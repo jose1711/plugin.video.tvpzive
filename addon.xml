@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.tvpzive" name="TVP na żywo" version="1.1.1" provider-name="jose1711">
+<addon id="plugin.video.tvpzive" name="TVP na żywo" version="1.2.0" provider-name="jose1711">
     <requires>
-        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="xbmc.python" version="3.0.1"/>
         <import addon="inputstream.adaptive" version="19.0.0"/>
     </requires>
     <extension point="xbmc.python.pluginsource" library="main.py">
@@ -10,11 +10,17 @@
     <extension point="xbmc.service" library="service.py"/>
     <extension point="xbmc.addon.metadata">
         <summary lang="sk_SK">TVP Polonia, TVP Info a TVP World naživo</summary>
+        <summary lang="cs_CZ">TVP Polonia, TVP Info a TVP World živě</summary>
+        <summary lang="pl_PL">TVP Polonia, TVP Info i TVP World na żywo</summary>
         <summary lang="en_GB">TVP Polonia, TVP Info and TVP World live</summary>
         <description lang="sk_SK">Živé vysielanie kanálov TVP, ktoré vod.tvp.pl sprístupňuje aj mimo Poľska. Bez prihlásenia.</description>
+        <description lang="cs_CZ">Živé vysílání kanálů TVP, které vod.tvp.pl zpřístupňuje i mimo Polsko. Bez přihlášení.</description>
+        <description lang="pl_PL">Kanały TVP na żywo, które vod.tvp.pl udostępnia także poza Polską. Bez logowania.</description>
         <description lang="en_GB">Live TVP channels that vod.tvp.pl makes available outside Poland. No login needed.</description>
         <platform>all</platform>
         <license>GPL-2.0-or-later</license>
+        <source>https://github.com/jose1711/plugin.video.tvpzive</source>
+        <news>1.2.0: standard add-on structure, translations (en, sk, cs, pl), Kodi 20 or newer required, subtitle service stops cleanly on exit</news>
         <assets>
             <icon>icon.png</icon>
         </assets>

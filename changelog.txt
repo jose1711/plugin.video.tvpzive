@@ -1,0 +1,8 @@
+1.2.0 (2026-12-28)
+- standard add-on structure: code in resources/lib, logos in resources/media
+- messages moved to language files (English, Slovak, Czech, Polish)
+- requires xbmc.python 3.0.1 (Kodi 20 or newer)
+- fixed: after playback the subtitle service no longer has to be killed when Kodi exits
+
+1.1.1 (2026-12-28)
+- first public release

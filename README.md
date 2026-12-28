@@ -12,7 +12,7 @@ a v Kodi zvoľte *Doplnky → Inštalovať zo súboru zip*. Doplnok sa sám neak
 ## Titulky
 
 Časť relácií má poľské titulky. Doplnok ich zapína automaticky a opravuje ich časovanie, inak by ich
-Kodi nezobrazilo: playlisty a titulky idú cez malé proxy na 127.0.0.1 (`service.py`), obraz a zvuk
+Kodi nezobrazilo: playlisty a titulky idú cez malé proxy na 127.0.0.1 (`resources/lib/proxy.py`), obraz a zvuk
 priamo z TVP.
 
 Známe obmedzenie: po ručnom výbere titulkovej stopy v menu prehrávača obraz na niekoľko sekúnd zastane.
